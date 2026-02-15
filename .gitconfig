@@ -1,0 +1,6 @@
+[user]
+	name = kaio
+	email = pkaio3971@gmail.com
+[safe]
+	directory = /storage/emulated/0/Download/java
+	directory = /sdcard/Download/java
